@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">AutoGLM</string>
+    <string name="accessibility_desc">允许自动点击、滑动、截图</string>
+
+    <!-- 按钮文字 -->
+    <string name="send">发送</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+
+    <!-- 提示信息 -->
+    <string name="please_config_api_key">请先配置 API Key</string>
+    <string name="please_input_command">请输入指令</string>
+    <string name="saved">已保存</string>
+
+    <!-- 任务状态 -->
+    <string name="executing">执行中...</string>
+    <string name="task_stopped">停止操作</string>
+    <string name="task_completed">任务完成：%s</string>
+    <string name="task_completed_toast">任务完成</string>
+    <string name="task_failed">任务失败</string>
+
+    <!-- AI 状态 -->
+    <string name="ai_thinking">正在思考并执行...</string>
+    <string name="user_prefix">我：%s</string>
+
+    <!-- API Key 配置 -->
+    <string name="api_key_config">API Key 配置</string>
+
+    <!-- 输入提示 -->
+    <string name="input_hint">输入指令...</string>
+
+    <!-- 清除历史 -->
+    <string name="clear_history">清除历史记录</string>
+    <string name="clear_history_confirm">确定要清除所有历史记录吗？</string>
+    <string name="history_cleared">历史记录已清除</string>
+</resources>

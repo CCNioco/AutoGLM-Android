@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 定义AppCompat主题（核心修复） -->
+    <style name="Theme.AutoGLM" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- 可选：自定义主题属性（如背景色） -->
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="colorPrimary">@android:color/holo_blue_light</item>
+        <item name="colorAccent">@android:color/holo_green_light</item>
+    </style>
+</resources>
